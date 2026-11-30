@@ -97,6 +97,12 @@ A **C++20 Minecraft log analyzer** that parses logs and crash reports to surface
 
 ---
 
+## Certifications & Achievements
+
+[![View Certificates](https://img.shields.io/badge/Certificates%20%26%20Achievements-45C491?style=for-the-badge&labelColor=350F4A)](https://github.com/Horrid-12/Certifications-and-Sponsorships)
+
+A collection of certifications, technical learning milestones, and participation records.
+
 ## 📊 GitHub Stats
 
 <p align="center">
