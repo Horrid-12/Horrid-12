@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #F0544F;
+            fill: #45C491;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -38,7 +38,7 @@
       }
     }
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #C6D8D3;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #C8F7E5;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -47,7 +47,7 @@
     .bold { font-weight: 700 }
     .lang-name {
       font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
-      fill: #C6D8D3;
+      fill: #C8F7E5;
     }
     .stagger {
       opacity: 0;
@@ -59,7 +59,7 @@
     .lang-progress{
       animation: growWidthAnimation 0.6s ease-in-out forwards;
     }
-    .progress-background { fill: #ddd; }
+    .progress-background { fill: #350F4A; }
     
           
 
@@ -99,9 +99,9 @@
           y="0.5"
           rx="4.5"
           height="99%"
-          stroke="#480A1E"
+          stroke="#350F4A"
           width="349"
-          fill="#3A3335"
+          fill="#21102B"
           stroke-opacity="1"
         />
 
@@ -140,7 +140,7 @@
           y="0"
           width="120.75"
           height="8"
-          fill="#f1e05a"
+          fill="#BFA2DB"
         />
       
         <rect
@@ -150,7 +150,7 @@
           y="0"
           width="93.45"
           height="8"
-          fill="#3572A5"
+          fill="#45C491"
         />
       
         <rect
@@ -160,7 +160,7 @@
           y="0"
           width="39.97"
           height="8"
-          fill="#3178c6"
+          fill="#C8F7E5"
         />
       
         <rect
@@ -170,7 +170,7 @@
           y="0"
           width="21.41"
           height="8"
-          fill="#e34c26"
+          fill="#BFA2DB"
         />
       
         <rect
@@ -180,7 +180,7 @@
           y="0"
           width="12.43"
           height="8"
-          fill="#663399"
+          fill="#45C491"
         />
       
         <rect
@@ -190,49 +190,49 @@
           y="0"
           width="11.99"
           height="8"
-          fill="#f34b7d"
+          fill="#C8F7E5"
         />
       
       
     <g transform="translate(0, 25)">
       <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+      <circle cx="5" cy="6" r="5" fill="#BFA2DB" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         JavaScript 40.25%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#3572A5" />
+      <circle cx="5" cy="6" r="5" fill="#45C491" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         Python 31.15%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#3178c6" />
+      <circle cx="5" cy="6" r="5" fill="#C8F7E5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         TypeScript 13.32%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#e34c26" />
+      <circle cx="5" cy="6" r="5" fill="#BFA2DB" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         HTML 7.14%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#663399" />
+      <circle cx="5" cy="6" r="5" fill="#45C491" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         CSS 4.14%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#f34b7d" />
+      <circle cx="5" cy="6" r="5" fill="#C8F7E5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         C++ 4.00%
       </text>
