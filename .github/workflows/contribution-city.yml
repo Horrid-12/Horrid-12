@@ -84,6 +84,14 @@ jobs:
               "#7A4FD0": "#45C491",
               "#FFFFFF": "#C8F7E5",
               "#3B1B8A": "#350F4A",
+              # Shaded island-wall tones emitted by the renderer.
+              "#200C3A": "#350F4A",
+              "#17092A": "#21102B",
+              "#1C0A32": "#350F4A",
+              "#140824": "#21102B",
+              "#18092A": "#350F4A",
+              "#10061F": "#21102B",
+              "#000": "#21102B",
           }
 
           for source, target in colors.items():
