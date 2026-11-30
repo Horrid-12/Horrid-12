@@ -1,0 +1,106 @@
+name: Generate Contribution City
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/contribution-city.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-city
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Generate isometric contribution city
+        uses: partialHuman/contribution-city@v1
+        with:
+          username: ${{ github.repository_owner }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+          theme: cyberpunk
+          layout: floating-island
+          height-preset: tall
+          height-mode: power
+          building-style: detailed
+          view-angle: isometric
+          width: "1200"
+          height: "720"
+          background: solid
+          output: profile/contribution-city.svg
+
+      - name: Recolor city to match the profile palette
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+
+          svg_path = Path("profile/contribution-city.svg")
+          svg = svg_path.read_text(encoding="utf-8")
+
+          # Contribution City currently offers preset themes. Start with cyberpunk
+          # for its isometric geometry, then map its renderer colors to the profile palette.
+          colors = {
+              "#07020F": "#21102B",
+              "#12051F": "#350F4A",
+              "#1A0B2E": "#350F4A",
+              "#10061D": "#21102B",
+              "#0A0414": "#21102B",
+              "#3B1668": "#BFA2DB",
+              "#190A2C": "#350F4A",
+              "#2A1048": "#350F4A",
+              "#F6E8FF": "#C8F7E5",
+              "#B28AD6": "#BFA2DB",
+              "#FF2BD6": "#45C491",
+              "#00E5FF": "#45C491",
+              "#6D28D9": "#45C491",
+              "#4C1D95": "#350F4A",
+              "#34146B": "#21102B",
+              "#4C2A85": "#BFA2DB",
+              "#1F0B40": "#350F4A",
+              "#A21CAF": "#BFA2DB",
+              "#7E1587": "#350F4A",
+              "#590F63": "#21102B",
+              "#6A2A80": "#BFA2DB",
+              "#3A0A47": "#350F4A",
+              "#B3169E": "#BFA2DB",
+              "#8A0F7A": "#350F4A",
+              "#7DF9FF": "#C8F7E5",
+              "#8A2F8F": "#BFA2DB",
+              "#4F0A55": "#350F4A",
+              "#8B5CF6": "#45C491",
+              "#6D3FD9": "#BFA2DB",
+              "#FFE8FF": "#C8F7E5",
+              "#7A4FD0": "#45C491",
+              "#FFFFFF": "#C8F7E5",
+              "#3B1B8A": "#350F4A",
+          }
+
+          for source, target in colors.items():
+              svg = re.sub(re.escape(source), target, svg, flags=re.IGNORECASE)
+
+          svg_path.write_text(svg, encoding="utf-8")
+          print(f"Recolored {svg_path} with the profile palette.")
+          PY
+
+      - name: Commit updated city
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/contribution-city.svg
+          if git diff --staged --quiet; then
+            echo "Contribution city is unchanged."
+          else
+            git commit -m "chore: update contribution city [skip ci]"
+            git push
+          fi
