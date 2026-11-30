@@ -31,25 +31,25 @@ I started with frontend development and have since wandered into Python, C#, bac
 
 ## Things I've Built
 
-[![Snowball](https://img.shields.io/badge/Snowball-C8F7E5?style=for-the-badge&labelColor=350F4A)](https://github.com/Horrid-12/Snowball)
+[![Snowball](https://img.shields.io/badge/Snowball-45C491?style=for-the-badge&labelColor=350F4A)](https://github.com/Horrid-12/Snowball)
 
-A **todo tracker and study app** that grew into one of my main projects.
+A **local-first productivity hub** bringing tasks, habits, focus sessions, calendar, and notes together across desktop, Android, and web.
 
-[![Spoons & Forks](https://img.shields.io/badge/Spoons%20%26%20Forks-45C491?style=for-the-badge&labelColor=21102B)](https://github.com/Horrid-12/Spoons-and-Forks)
+[![Spoons & Forks](https://img.shields.io/badge/Spoons%20%26%20Forks-C8F7E5?style=for-the-badge&labelColor=350F4A)](https://github.com/Horrid-12/Spoons-and-Forks)
 
-A **calorie-tracking application** built as another major project.
+A **local-first calorie and macro tracker** with AI-assisted food logging, built with Tauri 2.
 
 [![Student Analytics](https://img.shields.io/badge/Student%20Analytics-BFA2DB?style=for-the-badge&labelColor=350F4A)](https://github.com/Horrid-12/Student-Analytics)
 
-A university project focused on **student data and analytics**.
+A **teacher-student platform** that syncs class GitHub activity into role-based dashboards.
 
-[![Playnite Roblox Integration](https://img.shields.io/badge/Playnite%20Roblox%20Integration-C8F7E5?style=for-the-badge&labelColor=21102B)](https://github.com/Horrid-12/Playnite-Roblox-Integration)
+[![Felineye](https://img.shields.io/badge/Felineye-45C491?style=for-the-badge&labelColor=350F4A)](https://github.com/Horrid-12/Felineye)
 
-A project exploring **Playnite and Roblox integration**.
+An **AI-powered feline identification and wildlife discovery platform**, with local vision inference and uncertainty-aware results.
 
-[![Rotten Apples](https://img.shields.io/badge/Rotten%20Apples-45C491?style=for-the-badge&labelColor=350F4A)](https://github.com/Horrid-12/Rotten-Apples)
+[![MineSleuth](https://img.shields.io/badge/MineSleuth-C8F7E5?style=for-the-badge&labelColor=350F4A)](https://github.com/Horrid-12/MineSleuth)
 
-A **Minecraft** Datapack.
+A **C++20 Minecraft log analyzer** that parses logs and crash reports to surface errors and likely crash causes.
 
 ---
 
