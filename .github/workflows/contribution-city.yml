@@ -24,7 +24,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Generate isometric contribution city
-        uses: partialHuman/contribution-city@v1
+        uses: partialHuman/contribution-city@96b08e073ca31d1eb96badeccb41a3044ed9d6bf
         with:
           username: ${{ github.repository_owner }}
           token: ${{ secrets.GITHUB_TOKEN }}
