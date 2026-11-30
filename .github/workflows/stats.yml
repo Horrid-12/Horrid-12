@@ -20,7 +20,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&ring_color=F0544F&bg_color=3A3335&title_color=F0544F&text_color=C6D8D3&icon_color=9C6A07&border_color=480A1E&card_width=380          
+          options: username=${{ github.repository_owner }}&show_icons=true&ring_color=45C491&bg_color=21102B&title_color=45C491&text_color=C8F7E5&icon_color=BFA2DB&border_color=350F4A&card_width=380          
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -28,7 +28,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
          card: top-langs
-         options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&langs_color=F0544F,9C6A07,C6D8D3,F0544F,9C6A07,C6D8D3&bg_color=3A3335&title_color=F0544F&text_color=C6D8D3&border_color=480A1E&card_width=350
+         options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&langs_color=45C491,BFA2DB,C8F7E5,45C491,BFA2DB,C8F7E5&bg_color=21102B&title_color=45C491&text_color=C8F7E5&border_color=350F4A&card_width=350
          path: profile/top-langs.svg
          token: ${{ secrets.GITHUB_TOKEN }}
 
