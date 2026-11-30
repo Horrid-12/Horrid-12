@@ -135,11 +135,14 @@ A collection of certifications, technical learning milestones, and participation
 
 ---
 
-## 🐍 Contribution Snake
+## Contribution City
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/Horrid-12/Horrid-12/main/profile/github-contribution-snake.svg?v=2"
-    alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/Horrid-12/Horrid-12/main/profile/contribution-city.svg?v=1"
+    width="100%"
+    alt="Isometric GitHub contribution city"
   />
 </p>
+
+An isometric pixel-art city generated from my GitHub contribution activity.
