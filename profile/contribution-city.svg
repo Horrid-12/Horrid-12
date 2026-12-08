@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" shape-rendering="crispEdges" role="img" aria-labelledby="cc-title cc-desc">
   <title id="cc-title">Contribution City of @Horrid-12</title>
-  <desc id="cc-desc">Isometric pixel-art city of 780 contributions by @Horrid-12 between 2025-12-07 and 2026-12-07. Busiest day: 30 contributions. Longest streak: 16 days.</desc>
+  <desc id="cc-desc">Isometric pixel-art city of 802 contributions by @Horrid-12 between 2025-12-07 and 2026-12-08. Busiest day: 30 contributions. Longest streak: 17 days.</desc>
   <style>.bt{stop-color:#21102B}.bb{stop-color:#350F4A}.gt{fill:#350F4A;stroke:#350F4A;stroke-width:.5}.pt{fill:#350F4A;stroke:#BFA2DB;stroke-width:1}.pl{fill:#21102B;stroke:#BFA2DB;stroke-width:.75}.pr{fill:#21102B;stroke:#BFA2DB;stroke-width:.75}.tp{fill:#C8F7E5}.ts{fill:#BFA2DB}.ta{fill:#45C491}.sw{fill:#C8F7E5}.sc{fill:#45C491}.kw{stroke:#C8F7E5}.kc{stroke:#45C491}.R1{fill:#45C491;stroke:#350F4A;stroke-width:.6}.A1{fill:#350F4A;stroke:#350F4A;stroke-width:.6}.Z1{fill:#21102B;stroke:#350F4A;stroke-width:.6}.WL1{stroke:#45C491;opacity:.9}.WD1{stroke:#BFA2DB;opacity:.4}.XL1{stroke:#45C491;opacity:.75}.XD1{stroke:#BFA2DB;opacity:.3}.N1{stroke:#350F4A;stroke-width:1}.G1{fill:#45C491}.R2{fill:#BFA2DB;stroke:#350F4A;stroke-width:.6}.A2{fill:#350F4A;stroke:#350F4A;stroke-width:.6}.Z2{fill:#21102B;stroke:#350F4A;stroke-width:.6}.WL2{stroke:#45C491;opacity:.9}.WD2{stroke:#BFA2DB;opacity:.4}.XL2{stroke:#45C491;opacity:.75}.XD2{stroke:#BFA2DB;opacity:.3}.N2{stroke:#350F4A;stroke-width:1}.G2{fill:#45C491}.R3{fill:#45C491;stroke:#350F4A;stroke-width:.6}.A3{fill:#BFA2DB;stroke:#350F4A;stroke-width:.6}.Z3{fill:#350F4A;stroke:#350F4A;stroke-width:.6}.WL3{stroke:#C8F7E5;opacity:.9}.WD3{stroke:#BFA2DB;opacity:.4}.XL3{stroke:#C8F7E5;opacity:.75}.XD3{stroke:#BFA2DB;opacity:.3}.N3{stroke:#350F4A;stroke-width:1}.G3{fill:#45C491}.R4{fill:#45C491;stroke:#350F4A;stroke-width:.6}.A4{fill:#45C491;stroke:#350F4A;stroke-width:.6}.Z4{fill:#BFA2DB;stroke:#350F4A;stroke-width:.6}.WL4{stroke:#C8F7E5;opacity:.9}.WD4{stroke:#45C491;opacity:.4}.XL4{stroke:#C8F7E5;opacity:.75}.XD4{stroke:#45C491;opacity:.3}.N4{stroke:#350F4A;stroke-width:1}.G4{fill:#C8F7E5}path.w{fill:none;stroke-width:1.2}</style>
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -354,15 +354,15 @@
     </g>
     <g data-count="11">
       <title>2026-09-21: 11 contributions</title>
-      <polygon class="A3" points="792.6,472.3 804.7,478.4 804.7,560.2 792.6,554.2" />
-      <polygon class="Z3" points="804.7,478.4 816.7,472.3 816.7,554.2 804.7,560.2" />
-      <path class="w WL3" d="M796 488L801 486M796 497L801 495M796 507L801 504M796 525L801 523M796 535L801 532" />
-      <path class="w WD3" d="M796 479L801 476M796 516L801 514" />
-      <path class="w XL3" d="M808 486L813 488M808 495L813 497M808 504L813 507M808 523L813 525M808 532L813 535" />
-      <path class="w XD3" d="M808 476L813 479M808 514L813 516" />
-      <polygon class="R3" points="804.7,466.3 816.7,472.3 804.7,478.4 792.6,472.3" />
-      <path class="N3" fill="none" d="M804.7 472.3V464.3" />
-      <circle class="G3" cx="804.7" cy="464.3" r="1.5" />
+      <polygon class="A2" points="792.6,472.3 804.7,478.4 804.7,560.2 792.6,554.2" />
+      <polygon class="Z2" points="804.7,478.4 816.7,472.3 816.7,554.2 804.7,560.2" />
+      <path class="w WL2" d="M796 488L801 486M796 497L801 495M796 507L801 504M796 525L801 523M796 535L801 532" />
+      <path class="w WD2" d="M796 479L801 476M796 516L801 514" />
+      <path class="w XL2" d="M808 486L813 488M808 495L813 497M808 504L813 507M808 523L813 525M808 532L813 535" />
+      <path class="w XD2" d="M808 476L813 479M808 514L813 516" />
+      <polygon class="R2" points="804.7,466.3 816.7,472.3 804.7,478.4 792.6,472.3" />
+      <path class="N2" fill="none" d="M804.7 472.3V464.3" />
+      <circle class="G2" cx="804.7" cy="464.3" r="1.5" />
     </g>
     <g data-count="4">
       <title>2026-09-15: 4 contributions</title>
@@ -814,15 +814,15 @@
     </g>
     <g data-count="11">
       <title>2026-10-22: 11 contributions</title>
-      <polygon class="A3" points="804.7,514.5 816.7,520.5 816.7,602.4 804.7,596.4" />
-      <polygon class="Z3" points="816.7,520.5 828.8,514.5 828.8,596.4 816.7,602.4" />
-      <path class="w WL3" d="M808 521L813 518M808 530L813 528M808 539L813 537M808 558L813 556M808 568L813 565M808 577L813 574" />
-      <path class="w WD3" d="M808 549L813 546" />
-      <path class="w XL3" d="M820 518L825 521M820 528L825 530M820 537L825 539M820 556L825 558M820 565L825 568M820 574L825 577" />
-      <path class="w XD3" d="M820 546L825 549" />
-      <polygon class="R3" points="816.7,508.5 828.8,514.5 816.7,520.5 804.7,514.5" />
-      <path class="N3" fill="none" d="M816.7 514.5V506.5" />
-      <circle class="G3" cx="816.7" cy="506.5" r="1.5" />
+      <polygon class="A2" points="804.7,514.5 816.7,520.5 816.7,602.4 804.7,596.4" />
+      <polygon class="Z2" points="816.7,520.5 828.8,514.5 828.8,596.4 816.7,602.4" />
+      <path class="w WL2" d="M808 521L813 518M808 530L813 528M808 539L813 537M808 558L813 556M808 568L813 565M808 577L813 574" />
+      <path class="w WD2" d="M808 549L813 546" />
+      <path class="w XL2" d="M820 518L825 521M820 528L825 530M820 537L825 539M820 556L825 558M820 565L825 568M820 574L825 577" />
+      <path class="w XD2" d="M820 546L825 549" />
+      <polygon class="R2" points="816.7,508.5 828.8,514.5 816.7,520.5 804.7,514.5" />
+      <path class="N2" fill="none" d="M816.7 514.5V506.5" />
+      <circle class="G2" cx="816.7" cy="506.5" r="1.5" />
     </g>
     <g data-count="3">
       <title>2026-10-10: 3 contributions</title>
@@ -958,15 +958,15 @@
       <path class="w XD1" d="M796 587L801 589" />
       <polygon class="R1" points="792.6,567.6 804.7,573.6 792.6,579.6 780.6,573.6" />
     </g>
-    <g data-count="3">
-      <title>2026-12-06: 3 contributions</title>
-      <polygon class="A1" points="937.1,579.6 949.2,585.6 949.2,620.4 937.1,614.4" />
-      <polygon class="Z1" points="949.2,585.6 961.2,579.6 961.2,614.4 949.2,620.4" />
-      <path class="w WL1" d="M941 595L946 593" />
-      <path class="w WD1" d="M941 586L946 583" />
-      <path class="w XL1" d="M953 593L958 595" />
-      <path class="w XD1" d="M953 583L958 586" />
-      <polygon class="R1" points="949.2,573.6 961.2,579.6 949.2,585.6 937.1,579.6" />
+    <g data-count="4">
+      <title>2026-12-06: 4 contributions</title>
+      <polygon class="A1" points="937.1,572.8 949.2,578.8 949.2,620.4 937.1,614.4" />
+      <polygon class="Z1" points="949.2,578.8 961.2,572.8 961.2,614.4 949.2,620.4" />
+      <path class="w WL1" d="M941 588L946 586M941 598L946 595" />
+      <path class="w WD1" d="M941 579L946 577" />
+      <path class="w XL1" d="M953 586L958 588M953 595L958 598" />
+      <path class="w XD1" d="M953 577L958 579" />
+      <polygon class="R1" points="949.2,566.8 961.2,572.8 949.2,578.8 937.1,572.8" />
     </g>
     <g data-count="29">
       <title>2026-11-30: 29 contributions</title>
@@ -1036,17 +1036,17 @@
       <path class="N4" fill="none" d="M804.7 447.2V433.8" />
       <circle class="G4" cx="804.7" cy="433.8" r="1.5" />
     </g>
-    <g data-count="18">
-      <title>2026-12-07: 18 contributions</title>
-      <polygon class="A4" points="925.1,504.0 937.1,510.1 937.1,626.5 925.1,620.4" />
-      <polygon class="Z4" points="937.1,510.1 949.2,504.0 949.2,620.4 937.1,626.5" />
-      <path class="w WL4" d="M929 510L934 508M929 529L934 527M929 538L934 536M929 548L934 545M929 566L934 564M929 576L934 573M929 585L934 583M929 604L934 601" />
-      <path class="w WD4" d="M929 520L934 517M929 557L934 555M929 595L934 592" />
-      <path class="w XL4" d="M941 508L946 510M941 527L946 529M941 536L946 538M941 545L946 548M941 564L946 566M941 573L946 576M941 583L946 585M941 601L946 604" />
-      <path class="w XD4" d="M941 517L946 520M941 555L946 557M941 592L946 595" />
-      <polygon class="R4" points="937.1,498.0 949.2,504.0 937.1,510.1 925.1,504.0" />
-      <path class="N4" fill="none" d="M937.1 504.0V490.6" />
-      <circle class="G4" cx="937.1" cy="490.6" r="1.5" />
+    <g data-count="23">
+      <title>2026-12-07: 23 contributions</title>
+      <polygon class="A4" points="925.1,481.2 937.1,487.2 937.1,626.5 925.1,620.4" />
+      <polygon class="Z4" points="937.1,487.2 949.2,481.2 949.2,620.4 937.1,626.5" />
+      <path class="w WL4" d="M929 487L934 485M929 506L934 504M929 515L934 513M929 525L934 522M929 544L934 541M929 553L934 551M929 562L934 560M929 581L934 579M929 590L934 588M929 600L934 597" />
+      <path class="w WD4" d="M929 497L934 494M929 534L934 532M929 572L934 569" />
+      <path class="w XL4" d="M941 485L946 487M941 504L946 506M941 513L946 515M941 522L946 525M941 541L946 544M941 551L946 553M941 560L946 562M941 579L946 581M941 588L946 590M941 597L946 600" />
+      <path class="w XD4" d="M941 494L946 497M941 532L946 534M941 569L946 572" />
+      <polygon class="R4" points="937.1,475.1 949.2,481.2 937.1,487.2 925.1,481.2" />
+      <path class="N4" fill="none" d="M937.1 481.2V467.8" />
+      <circle class="G4" cx="937.1" cy="467.8" r="1.5" />
     </g>
     <g data-count="20">
       <title>2026-12-01: 20 contributions</title>
@@ -1079,6 +1079,18 @@
       <path class="w WL1" d="M856 585L861 583M856 594L861 592M856 604L861 601" />
       <path class="w XL1" d="M869 583L873 585M869 592L873 594M869 601L873 604" />
       <polygon class="R1" points="864.9,572.8 876.9,578.8 864.9,584.8 852.9,578.8" />
+    </g>
+    <g data-count="16">
+      <title>2026-12-08: 16 contributions</title>
+      <polygon class="A3" points="913.1,519.6 925.1,525.6 925.1,632.5 913.1,626.5" />
+      <polygon class="Z3" points="925.1,525.6 937.1,519.6 937.1,626.5 925.1,632.5" />
+      <path class="w WL3" d="M917 526L921 523M917 535L921 533M917 554L921 551M917 563L921 561M917 573L921 570M917 591L921 589M917 601L921 598M917 610L921 608" />
+      <path class="w WD3" d="M917 545L921 542M917 582L921 580" />
+      <path class="w XL3" d="M929 523L934 526M929 533L934 535M929 551L934 554M929 561L934 563M929 570L934 573M929 589L934 591M929 598L934 601M929 608L934 610" />
+      <path class="w XD3" d="M929 542L934 545M929 580L934 582" />
+      <polygon class="R3" points="925.1,513.5 937.1,519.6 925.1,525.6 913.1,519.6" />
+      <path class="N3" fill="none" d="M925.1 519.6V511.6" />
+      <circle class="G3" cx="925.1" cy="511.6" r="1.5" />
     </g>
     <g data-count="27">
       <title>2026-12-02: 27 contributions</title>
@@ -1164,12 +1176,12 @@
   <g id="city-hud" transform="translate(40, 42)">
     <circle class="ta" cx="0" cy="-6" r="4" filter="url(#glow)" />
     <text class="tp" x="14" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="1.5">CONTRIBUTION CITY</text>
-    <text class="ts" x="14" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.5">@Horrid-12  |  2025-12-07 &#8594; 2026-12-07  |  +23 private</text>
+    <text class="ts" x="14" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.5">@Horrid-12  |  2025-12-07 &#8594; 2026-12-08  |  +23 private</text>
     <g transform="translate(960, -6)">
       <text class="ts" x="0" y="6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">CONTRIBUTIONS</text>
-      <text class="ta" x="0" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">780</text>
+      <text class="ta" x="0" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">802</text>
       <text class="ts" x="100" y="6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">PEAK / STREAK</text>
-      <text class="tp" x="100" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">30 <tspan class="ts" font-size="11">/ 16d</tspan></text>
+      <text class="tp" x="100" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">30 <tspan class="ts" font-size="11">/ 17d</tspan></text>
     </g>
   </g>
 </svg>
