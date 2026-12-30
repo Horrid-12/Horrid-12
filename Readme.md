@@ -9,6 +9,14 @@
 
 ### `Average CS Aspirant`
 
+<p align="center">
+  <img
+    src="profile/hero-too.webp"
+    width="100%"
+    alt="Can I be a hero too?"
+  />
+</p>
+
 > Started with an 8th-grade HTML lecture. Somehow, it escalated into programming.
 
 I'm a student developer from India who enjoys building things, experimenting with new technologies, and occasionally creating bugs that become features.
