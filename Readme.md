@@ -1,4 +1,4 @@
-# 🦇 Hi, I'm Swar
+#  Hi, I'm Swar
 
 <p>
   <img
@@ -17,15 +17,15 @@ I started with frontend development and have since wandered into Python, C#, bac
 
 ---
 
-## 🧛 About Me
+##  About Me
 
-* 🌍 Based in **India**
-* 🔭 Currently working on **[Spoons & Forks](https://github.com/Horrid-12/Spoons-and-Forks)** and **Reversing Vivo Components**
-* 🧠 Currently learning **Advanced Python, C#, and Python frameworks**
-* 🤝 Interested in collaborating on **Minecraft projects, Python projects, and interesting ideas**
-* 💻 Started programming through **HTML and frontend development**
-* 🛠️ I like building projects for Funsies
-* 🕹 I also Love Pokemons
+*  Based in **India**
+*  Currently working on **[Spoons & Forks](https://github.com/Horrid-12/Spoons-and-Forks)** and **Reversing Vivo Components**
+*  Currently learning **Advanced Python, C#, and Python frameworks**
+*  Interested in collaborating on **Minecraft projects, Python projects, and interesting ideas**
+*  Started programming through **HTML and frontend development**
+*  I like building projects for Funsies
+*  I also Love Pokemons
 
 ---
 
@@ -53,7 +53,7 @@ A **C++20 Minecraft log analyzer** that parses logs and crash reports to surface
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Languages
 
@@ -103,7 +103,7 @@ A **C++20 Minecraft log analyzer** that parses logs and crash reports to surface
 
 A collection of certifications, technical learning milestones, and participation records.
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <p align="center">
   <img
@@ -119,7 +119,7 @@ A collection of certifications, technical learning milestones, and participation
 </p>
 <p align="center"> <img src="https://streak-stats.demolab.com?user=Horrid-12&background=21102B&border=350F4A&stroke=45C491&ring=45C491&fire=BFA2DB&currStreakNum=C8F7E5&sideNums=C8F7E5&currStreakLabel=45C491&sideLabels=BFA2DB&dates=C8F7E5&hide_border=true" alt="GitHub Streak Stats" /> </p>
 
-## 🌐 Socials
+##  Socials
 
 <p>
   <a href="https://github.com/Horrid-12">
