@@ -11,7 +11,7 @@
 
 <p align="center">
   <img
-    src="profile/hero-too.webp"
+    src="profile/img-2026-12-30-21-20-36.png"
     width="100%"
     alt="Can I be a hero too?"
   />
