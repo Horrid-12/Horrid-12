@@ -51,17 +51,17 @@ jobs:
           # Contribution City currently offers preset themes. Start with cyberpunk
           # for its isometric geometry, then map its renderer colors to the profile palette.
           colors = {
-              "#07020F": "#21102B",
-              "#12051F": "#350F4A",
+              "#07020F": "#070600",
+              "#12051F": "#070600",
               "#1A0B2E": "#350F4A",
               "#10061D": "#21102B",
               "#0A0414": "#21102B",
-              "#3B1668": "#BFA2DB",
+              "#3B1668": "#279AF1",
               "#190A2C": "#350F4A",
               "#2A1048": "#350F4A",
-              "#F6E8FF": "#C8F7E5",
+              "#F6E8FF": "#F7F7FF",
               "#B28AD6": "#BFA2DB",
-              "#FF2BD6": "#45C491",
+              "#FF2BD6": "#EA526F",
               "#00E5FF": "#45C491",
               "#6D28D9": "#45C491",
               "#4C1D95": "#350F4A",
