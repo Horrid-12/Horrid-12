@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" shape-rendering="crispEdges" role="img" aria-labelledby="cc-title cc-desc">
   <title id="cc-title">Contribution City of @Horrid-12</title>
-  <desc id="cc-desc">Isometric pixel-art city of 909 contributions by @Horrid-12 between 2025-12-28 and 2026-12-30. Busiest day: 30 contributions. Longest streak: 39 days.</desc>
+  <desc id="cc-desc">Isometric pixel-art city of 923 contributions by @Horrid-12 between 2025-12-28 and 2026-12-31. Busiest day: 30 contributions. Longest streak: 40 days.</desc>
   <style>.bt{stop-color:#21102B}.bb{stop-color:#350F4A}.gt{fill:#350F4A;stroke:#350F4A;stroke-width:.5}.pt{fill:#350F4A;stroke:#BFA2DB;stroke-width:1}.pl{fill:#21102B;stroke:#BFA2DB;stroke-width:.75}.pr{fill:#21102B;stroke:#BFA2DB;stroke-width:.75}.tp{fill:#C8F7E5}.ts{fill:#BFA2DB}.ta{fill:#45C491}.sw{fill:#C8F7E5}.sc{fill:#45C491}.kw{stroke:#C8F7E5}.kc{stroke:#45C491}.R1{fill:#45C491;stroke:#350F4A;stroke-width:.6}.A1{fill:#350F4A;stroke:#350F4A;stroke-width:.6}.Z1{fill:#21102B;stroke:#350F4A;stroke-width:.6}.WL1{stroke:#45C491;opacity:.9}.WD1{stroke:#BFA2DB;opacity:.4}.XL1{stroke:#45C491;opacity:.75}.XD1{stroke:#BFA2DB;opacity:.3}.N1{stroke:#350F4A;stroke-width:1}.G1{fill:#45C491}.R2{fill:#BFA2DB;stroke:#350F4A;stroke-width:.6}.A2{fill:#350F4A;stroke:#350F4A;stroke-width:.6}.Z2{fill:#21102B;stroke:#350F4A;stroke-width:.6}.WL2{stroke:#45C491;opacity:.9}.WD2{stroke:#BFA2DB;opacity:.4}.XL2{stroke:#45C491;opacity:.75}.XD2{stroke:#BFA2DB;opacity:.3}.N2{stroke:#350F4A;stroke-width:1}.G2{fill:#45C491}.R3{fill:#45C491;stroke:#350F4A;stroke-width:.6}.A3{fill:#BFA2DB;stroke:#350F4A;stroke-width:.6}.Z3{fill:#350F4A;stroke:#350F4A;stroke-width:.6}.WL3{stroke:#C8F7E5;opacity:.9}.WD3{stroke:#BFA2DB;opacity:.4}.XL3{stroke:#C8F7E5;opacity:.75}.XD3{stroke:#BFA2DB;opacity:.3}.N3{stroke:#350F4A;stroke-width:1}.G3{fill:#45C491}.R4{fill:#45C491;stroke:#350F4A;stroke-width:.6}.A4{fill:#45C491;stroke:#350F4A;stroke-width:.6}.Z4{fill:#BFA2DB;stroke:#350F4A;stroke-width:.6}.WL4{stroke:#C8F7E5;opacity:.9}.WD4{stroke:#45C491;opacity:.4}.XL4{stroke:#C8F7E5;opacity:.75}.XD4{stroke:#45C491;opacity:.3}.N4{stroke:#350F4A;stroke-width:1}.G4{fill:#C8F7E5}path.w{fill:none;stroke-width:1.2}</style>
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -1306,13 +1306,17 @@
       <path class="N2" fill="none" d="M828.8 549.9V541.9" />
       <circle class="G2" cx="828.8" cy="541.9" r="1.5" />
     </g>
-    <g data-count="4">
-      <title>2026-12-30: 4 contributions</title>
-      <polygon class="A1" points="901.0,590.9 913.1,596.9 913.1,638.5 901.0,632.5" />
-      <polygon class="Z1" points="913.1,596.9 925.1,590.9 925.1,632.5 913.1,638.5" />
-      <path class="w WL1" d="M905 597L909 595M905 606L909 604M905 616L909 613" />
-      <path class="w XL1" d="M917 595L921 597M917 604L921 606M917 613L921 616" />
-      <polygon class="R1" points="913.1,584.8 925.1,590.9 913.1,596.9 901.0,590.9" />
+    <g data-count="9">
+      <title>2026-12-30: 9 contributions</title>
+      <polygon class="A2" points="901.0,561.3 913.1,567.3 913.1,638.5 901.0,632.5" />
+      <polygon class="Z2" points="913.1,567.3 925.1,561.3 925.1,632.5 913.1,638.5" />
+      <path class="w WL2" d="M905 568L909 565M905 577L909 574M905 586L909 584M905 605L909 603M905 614L909 612" />
+      <path class="w WD2" d="M905 596L909 593" />
+      <path class="w XL2" d="M917 565L921 568M917 574L921 577M917 584L921 586M917 603L921 605M917 612L921 614" />
+      <path class="w XD2" d="M917 593L921 596" />
+      <polygon class="R2" points="913.1,555.3 925.1,561.3 913.1,567.3 901.0,561.3" />
+      <path class="N2" fill="none" d="M913.1 561.3V553.3" />
+      <circle class="G2" cx="913.1" cy="553.3" r="1.5" />
     </g>
     <g data-count="4">
       <title>2026-12-24: 4 contributions</title>
@@ -1341,6 +1345,18 @@
       <polygon class="R2" points="840.8,555.3 852.9,561.3 840.8,567.3 828.8,561.3" />
       <path class="N2" fill="none" d="M840.8 561.3V553.3" />
       <circle class="G2" cx="840.8" cy="553.3" r="1.5" />
+    </g>
+    <g data-count="9">
+      <title>2026-12-31: 9 contributions</title>
+      <polygon class="A2" points="889.0,567.3 901.0,573.3 901.0,644.5 889.0,638.5" />
+      <polygon class="Z2" points="901.0,573.3 913.1,567.3 913.1,638.5 901.0,644.5" />
+      <path class="w WL2" d="M893 583L897 580M893 592L897 590M893 602L897 599M893 620L897 618" />
+      <path class="w WD2" d="M893 574L897 571M893 611L897 609" />
+      <path class="w XL2" d="M905 580L909 583M905 590L909 592M905 599L909 602M905 618L909 620" />
+      <path class="w XD2" d="M905 571L909 574M905 609L909 611" />
+      <polygon class="R2" points="901.0,561.3 913.1,567.3 901.0,573.3 889.0,567.3" />
+      <path class="N2" fill="none" d="M901.0 567.3V559.3" />
+      <circle class="G2" cx="901.0" cy="559.3" r="1.5" />
     </g>
     <g data-count="8">
       <title>2026-12-25: 8 contributions</title>
@@ -1374,12 +1390,12 @@
   <g id="city-hud" transform="translate(40, 42)">
     <circle class="ta" cx="0" cy="-6" r="4" filter="url(#glow)" />
     <text class="tp" x="14" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="1.5">CONTRIBUTION CITY</text>
-    <text class="ts" x="14" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.5">@Horrid-12  |  2025-12-28 &#8594; 2026-12-30  |  +42 private</text>
+    <text class="ts" x="14" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.5">@Horrid-12  |  2025-12-28 &#8594; 2026-12-31  |  +42 private</text>
     <g transform="translate(960, -6)">
       <text class="ts" x="0" y="6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">CONTRIBUTIONS</text>
-      <text class="ta" x="0" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">909</text>
+      <text class="ta" x="0" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">923</text>
       <text class="ts" x="100" y="6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">PEAK / STREAK</text>
-      <text class="tp" x="100" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">30 <tspan class="ts" font-size="11">/ 39d</tspan></text>
+      <text class="tp" x="100" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">30 <tspan class="ts" font-size="11">/ 40d</tspan></text>
     </g>
   </g>
 </svg>
