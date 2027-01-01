@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" shape-rendering="crispEdges" role="img" aria-labelledby="cc-title cc-desc">
   <title id="cc-title">Contribution City of @Horrid-12</title>
-  <desc id="cc-desc">Isometric pixel-art city of 923 contributions by @Horrid-12 between 2025-12-28 and 2026-12-31. Busiest day: 30 contributions. Longest streak: 40 days.</desc>
+  <desc id="cc-desc">Isometric pixel-art city of 934 contributions by @Horrid-12 between 2025-12-28 and 2027-01-01. Busiest day: 30 contributions. Longest streak: 41 days.</desc>
   <style>.bt{stop-color:#070600}.bb{stop-color:#070600}.gt{fill:#070600;stroke:#070600;stroke-width:.5}.pt{fill:#070600;stroke:#279AF1;stroke-width:1}.pl{fill:#070600;stroke:#279AF1;stroke-width:.75}.pr{fill:#070600;stroke:#279AF1;stroke-width:.75}.tp{fill:#F7F7FF}.ts{fill:#23B5D3}.ta{fill:#EA526F}.sw{fill:#F7F7FF}.sc{fill:#EA526F}.kw{stroke:#F7F7FF}.kc{stroke:#EA526F}.R1{fill:#279AF1;stroke:#070600;stroke-width:.6}.A1{fill:#070600;stroke:#070600;stroke-width:.6}.Z1{fill:#070600;stroke:#070600;stroke-width:.6}.WL1{stroke:#EA526F;opacity:.9}.WD1{stroke:#23B5D3;opacity:.4}.XL1{stroke:#EA526F;opacity:.75}.XD1{stroke:#23B5D3;opacity:.3}.N1{stroke:#070600;stroke-width:1}.G1{fill:#EA526F}.R2{fill:#23B5D3;stroke:#070600;stroke-width:.6}.A2{fill:#070600;stroke:#070600;stroke-width:.6}.Z2{fill:#070600;stroke:#070600;stroke-width:.6}.WL2{stroke:#EA526F;opacity:.9}.WD2{stroke:#23B5D3;opacity:.4}.XL2{stroke:#EA526F;opacity:.75}.XD2{stroke:#23B5D3;opacity:.3}.N2{stroke:#070600;stroke-width:1}.G2{fill:#EA526F}.R3{fill:#EA526F;stroke:#070600;stroke-width:.6}.A3{fill:#23B5D3;stroke:#070600;stroke-width:.6}.Z3{fill:#070600;stroke:#070600;stroke-width:.6}.WL3{stroke:#F7F7FF;opacity:.9}.WD3{stroke:#23B5D3;opacity:.4}.XL3{stroke:#F7F7FF;opacity:.75}.XD3{stroke:#23B5D3;opacity:.3}.N3{stroke:#070600;stroke-width:1}.G3{fill:#EA526F}.R4{fill:#EA526F;stroke:#070600;stroke-width:.6}.A4{fill:#23B5D3;stroke:#070600;stroke-width:.6}.Z4{fill:#23B5D3;stroke:#070600;stroke-width:.6}.WL4{stroke:#F7F7FF;opacity:.9}.WD4{stroke:#279AF1;opacity:.4}.XL4{stroke:#F7F7FF;opacity:.75}.XD4{stroke:#279AF1;opacity:.3}.N4{stroke:#070600;stroke-width:1}.G4{fill:#F7F7FF}path.w{fill:none;stroke-width:1.2}</style>
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -1380,6 +1380,18 @@
       <path class="w XD1" d="M856 601L861 603" />
       <polygon class="R1" points="852.9,590.9 864.9,596.9 852.9,602.9 840.8,596.9" />
     </g>
+    <g data-count="11">
+      <title>2027-01-01: 11 contributions</title>
+      <polygon class="A2" points="876.9,562.6 889.0,568.7 889.0,650.5 876.9,644.5" />
+      <polygon class="Z2" points="889.0,568.7 901.0,562.6 901.0,644.5 889.0,650.5" />
+      <path class="w WL2" d="M881 569L885 566M881 588L885 585M881 597L885 595M881 606L885 604M881 625L885 623" />
+      <path class="w WD2" d="M881 578L885 576M881 616L885 613" />
+      <path class="w XL2" d="M893 566L897 569M893 585L897 588M893 595L897 597M893 604L897 606M893 623L897 625" />
+      <path class="w XD2" d="M893 576L897 578M893 613L897 616" />
+      <polygon class="R2" points="889.0,556.6 901.0,562.6 889.0,568.7 876.9,562.6" />
+      <path class="N2" fill="none" d="M889.0 562.6V554.6" />
+      <circle class="G2" cx="889.0" cy="554.6" r="1.5" />
+    </g>
     <g data-count="1">
       <title>2026-12-26: 1 contribution</title>
       <polygon class="A1" points="852.9,625.1 864.9,631.1 864.9,650.5 852.9,644.5" />
@@ -1390,12 +1402,12 @@
   <g id="city-hud" transform="translate(40, 42)">
     <circle class="ta" cx="0" cy="-6" r="4" filter="url(#glow)" />
     <text class="tp" x="14" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="1.5">CONTRIBUTION CITY</text>
-    <text class="ts" x="14" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.5">@Horrid-12  |  2025-12-28 &#8594; 2026-12-31  |  +42 private</text>
+    <text class="ts" x="14" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.5">@Horrid-12  |  2025-12-28 &#8594; 2027-01-01  |  +42 private</text>
     <g transform="translate(960, -6)">
       <text class="ts" x="0" y="6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">CONTRIBUTIONS</text>
-      <text class="ta" x="0" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">923</text>
+      <text class="ta" x="0" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">934</text>
       <text class="ts" x="100" y="6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">PEAK / STREAK</text>
-      <text class="tp" x="100" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">30 <tspan class="ts" font-size="11">/ 40d</tspan></text>
+      <text class="tp" x="100" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">30 <tspan class="ts" font-size="11">/ 41d</tspan></text>
     </g>
   </g>
 </svg>
